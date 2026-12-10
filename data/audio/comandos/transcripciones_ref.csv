@@ -1,0 +1,11 @@
+﻿archivo,transcripcion_ref
+cmd_01.wav,mostrar vehículos de emergencia
+cmd_02.wav,activar alerta de congestión
+cmd_03.wav,reportar accidente en la intersección
+cmd_04.wav,cuántos autos hay en la escena
+cmd_05.wav,mostrar el mapa de profundidad
+cmd_06.wav,detener la alerta de sirena
+cmd_07.wav,simular lluvia en el video
+cmd_08.wav,buscar peatones cerca del carril
+cmd_09.wav,mostrar la latencia del sistema
+cmd_10.wav,guardar el registro de alertas

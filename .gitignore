@@ -1,0 +1,7 @@
+raw_voz/
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+.env
+kaggle.json
+.DS_Store

@@ -1,0 +1,68 @@
+﻿ruta,modalidad,tamano_kb,fuente_open_data,licencia,ground_truth,origen_sincronizacion
+data/video/clip_01.mp4,video,8101.6,BDD100K — Driving Video with Object Tracking (Kaggle),BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,trafico_urbano (IDs de vehículos verificados manualmente),nativa_sin_audio
+data/video/clip_02.mp4,video,13662.8,BDD100K — Driving Video with Object Tracking (Kaggle),BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,trafico_urbano (IDs de vehículos verificados manualmente),nativa_sin_audio
+data/video/clip_03.mp4,video,2726.1,BDD100K — Driving Video with Object Tracking (Kaggle),BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,trafico_urbano (IDs de vehículos verificados manualmente),nativa_sin_audio
+data/audio/car_horn_01_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),car_horn (evento),no_aplica
+data/audio/car_horn_02_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),car_horn (evento),no_aplica
+data/audio/car_horn_03_16k.wav,audio,84.1,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),car_horn (evento),no_aplica
+data/audio/car_horn_04_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),car_horn (evento),no_aplica
+data/audio/car_horn_05_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),car_horn (evento),no_aplica
+data/audio/car_horn_06_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),car_horn (evento),no_aplica
+data/audio/engine_idling_01_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),engine_idling (normal),no_aplica
+data/audio/engine_idling_02_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),engine_idling (normal),no_aplica
+data/audio/engine_idling_03_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),engine_idling (normal),no_aplica
+data/audio/engine_idling_04_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),engine_idling (normal),no_aplica
+data/audio/engine_idling_05_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),engine_idling (normal),no_aplica
+data/audio/engine_idling_06_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),engine_idling (normal),no_aplica
+data/audio/engine_idling_07_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),engine_idling (normal),no_aplica
+data/audio/engine_idling_08_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),engine_idling (normal),no_aplica
+data/audio/engine_idling_09_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),engine_idling (normal),no_aplica
+data/audio/engine_idling_10_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),engine_idling (normal),no_aplica
+data/audio/engine_idling_11_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),engine_idling (normal),no_aplica
+data/audio/engine_idling_12_16k.wav,audio,112.2,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),engine_idling (normal),no_aplica
+data/audio/siren_01_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),siren (evento),no_aplica
+data/audio/siren_02_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),siren (evento),no_aplica
+data/audio/siren_03_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),siren (evento),no_aplica
+data/audio/siren_04_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),siren (evento),no_aplica
+data/audio/siren_05_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),siren (evento),no_aplica
+data/audio/siren_06_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),siren (evento),no_aplica
+data/audio/siren_07_16k.wav,audio,125.0,UrbanSound8K (Hugging Face danavery/urbansound8K),UrbanSound8K — CC BY-NC (uso no comercial),siren (evento),no_aplica
+data/audio/comandos/cmd_01.wav,voz,140.5,Grabación propia del equipo (con consentimiento),Propia del equipo,mostrar vehículos de emergencia,no_aplica
+data/audio/comandos/cmd_02.wav,voz,93.6,Grabación propia del equipo (con consentimiento),Propia del equipo,activar alerta de congestión,no_aplica
+data/audio/comandos/cmd_03.wav,voz,113.6,Grabación propia del equipo (con consentimiento),Propia del equipo,reportar accidente en la intersección,no_aplica
+data/audio/comandos/cmd_04.wav,voz,108.6,Grabación propia del equipo (con consentimiento),Propia del equipo,cuántos autos hay en la escena,no_aplica
+data/audio/comandos/cmd_05.wav,voz,96.1,Grabación propia del equipo (con consentimiento),Propia del equipo,mostrar el mapa de profundidad,no_aplica
+data/audio/comandos/cmd_06.wav,voz,83.0,Grabación propia del equipo (con consentimiento),Propia del equipo,detener la alerta de sirena,no_aplica
+data/audio/comandos/cmd_07.wav,voz,88.6,Grabación propia del equipo (con consentimiento),Propia del equipo,simular lluvia en el video,no_aplica
+data/audio/comandos/cmd_08.wav,voz,131.1,Grabación propia del equipo (con consentimiento),Propia del equipo,buscar peatones cerca del carril,no_aplica
+data/audio/comandos/cmd_09.wav,voz,103.0,Grabación propia del equipo (con consentimiento),Propia del equipo,mostrar la latencia del sistema,no_aplica
+data/audio/comandos/cmd_10.wav,voz,88.0,Grabación propia del equipo (con consentimiento),Propia del equipo,guardar el registro de alertas,no_aplica
+data/frames/clip01_f01.jpg,imagen,175.0,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,trafico_denso,frame_de_clip_01
+data/frames/clip01_f02.jpg,imagen,184.9,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,trafico_denso,frame_de_clip_01
+data/frames/clip01_f03.jpg,imagen,150.3,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,trafico_fluido,frame_de_clip_01
+data/frames/clip01_f04.jpg,imagen,113.7,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,via_libre,frame_de_clip_01
+data/frames/clip01_f05.jpg,imagen,114.7,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,via_libre,frame_de_clip_01
+data/frames/clip01_f06.jpg,imagen,107.4,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,trafico_fluido,frame_de_clip_01
+data/frames/clip01_f07.jpg,imagen,108.3,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,trafico_fluido,frame_de_clip_01
+data/frames/clip01_f08.jpg,imagen,111.5,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,trafico_fluido,frame_de_clip_01
+data/frames/clip01_f09.jpg,imagen,116.9,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,trafico_fluido,frame_de_clip_01
+data/frames/clip02_f01.jpg,imagen,191.4,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,interseccion,frame_de_clip_02
+data/frames/clip02_f02.jpg,imagen,229.7,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,interseccion,frame_de_clip_02
+data/frames/clip02_f03.jpg,imagen,228.0,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,interseccion,frame_de_clip_02
+data/frames/clip02_f04.jpg,imagen,230.2,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,interseccion,frame_de_clip_02
+data/frames/clip02_f05.jpg,imagen,231.2,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,interseccion,frame_de_clip_02
+data/frames/clip02_f06.jpg,imagen,233.5,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,interseccion,frame_de_clip_02
+data/frames/clip02_f07.jpg,imagen,265.2,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,interseccion,frame_de_clip_02
+data/frames/clip02_f08.jpg,imagen,279.2,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,interseccion,frame_de_clip_02
+data/frames/clip02_f09.jpg,imagen,274.6,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,interseccion,frame_de_clip_02
+data/frames/clip03_f01.jpg,imagen,164.0,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,trafico_denso,frame_de_clip_03
+data/frames/clip03_f02.jpg,imagen,165.3,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,trafico_denso,frame_de_clip_03
+data/frames/clip03_f03.jpg,imagen,168.6,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,trafico_denso,frame_de_clip_03
+data/frames/clip03_f04.jpg,imagen,171.8,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,trafico_denso,frame_de_clip_03
+data/frames/clip03_f05.jpg,imagen,174.8,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,trafico_denso,frame_de_clip_03
+data/frames/clip03_f06.jpg,imagen,175.6,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,trafico_denso,frame_de_clip_03
+data/frames/clip03_f07.jpg,imagen,173.4,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,trafico_denso,frame_de_clip_03
+data/frames/clip03_f08.jpg,imagen,174.0,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,trafico_denso,frame_de_clip_03
+data/frames/clip03_f09.jpg,imagen,157.3,BDD100K — frame extraído de data/video,BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico,trafico_denso,frame_de_clip_03
+data/synced/escena_01.mp4,video+audio,8306.2,BDD100K + UrbanSound8K (mezcla FFmpeg),BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico / UrbanSound8K — CC BY-NC (uso no comercial),siren en t=5.0s,ffmpeg_mix: video=clip_01.mp4 fondo=engine_idling_01_16k.wav evento=siren_01_16k.wav t=5.0s
+data/synced/escena_02.mp4,video+audio,13888.7,BDD100K + UrbanSound8K (mezcla FFmpeg),BDD100K (UC Berkeley) vía Kaggle robikscube — CC0-1.0 según Kaggle; uso académico / UrbanSound8K — CC BY-NC (uso no comercial),car_horn en t=10.0s,ffmpeg_mix: video=clip_02.mp4 fondo=engine_idling_02_16k.wav evento=car_horn_01_16k.wav t=10.0s
