@@ -1,0 +1,3 @@
+modelo,tarea,metrica,valor,tamano_mb,lat_media_ms,lat_p95_ms
+Depth-Anything-V2-Small,profundidad,proximidad media,0.388,94.5,114.4,147.5
+CLIP ViT-B/32,zero-shot,exactitud (%),59.3,577.1,22.8,26.2

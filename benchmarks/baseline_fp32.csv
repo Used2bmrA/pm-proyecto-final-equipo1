@@ -1,0 +1,7 @@
+﻿Servicio,Metrica,Calidad,Tamano_MB,Lat_ms
+UD6 Depth-Anything-V2-Small,proximidad media,ref.,94.5,179.6
+UD6 CLIP ViT-B/32,exactitud zero-shot,59.3 %,577.1,36.2
+UD7 AST,F1 evento/normal,0.96,330.3,1017.9
+UD7 Whisper small,WER,2.0 %,922.1,436.5
+UD8 YOLO11n,ID switches,7,10.0,18.3
+UD8 RAFT-Small,flujo medio (px),2.92,3.8,68.7
