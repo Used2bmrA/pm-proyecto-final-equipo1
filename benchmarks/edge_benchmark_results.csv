@@ -1,0 +1,3 @@
+﻿Modelo,Tamano_MB,p50_ms,p95_ms,FPS,Speedup_x,Compresion_%,Delta_prec_%
+YOLO11n FP32,10.7,104.4,152.0,9.6,0.17,71.7,25.13
+YOLO11n INT8,3.0,609.4,1155.5,1.6,0.17,71.7,25.13
